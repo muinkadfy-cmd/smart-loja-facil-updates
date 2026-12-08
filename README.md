@@ -1,8 +1,8 @@
 ﻿Smart Loja Facil updates
 
-Versao atual: 2.3.93
+Versao atual: 2.3.94
 
 Arquivos publicados:
 - latest.json
-- MEU SAPATO_2.3.93_x64_en-US.msi
-- MEU SAPATO_2.3.93_x64_en-US.msi.sig
+- MEU SAPATO_2.3.94_x64_en-US.msi
+- MEU SAPATO_2.3.94_x64_en-US.msi.sig
